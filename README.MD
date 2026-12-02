@@ -2,7 +2,7 @@
 
 # IoT Projects Documentation
 
-**Labschool Project** &nbsp;•&nbsp; **ToT Project**
+<!-- **Labschool Project** &nbsp;•&nbsp; **ToT Project** -->
 
 </div>
 
