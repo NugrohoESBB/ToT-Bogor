@@ -30,7 +30,7 @@
 ---
 ---
 
-## ESP8266 NodeMCU Pin-Out
+## ESP8266 NodeMCU 30 pin Pin-Out
 
 ![Pinout ESP32 DevKit V1](https://github.com/NugrohoESBB/ToT-Bogor/blob/main/esp8266-nodemcu-pinout.jpg)
 
