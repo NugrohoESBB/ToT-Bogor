@@ -3,8 +3,8 @@
 #define PIN_SOIL    A0
 #define PIN_RELAY   5
 
-#define RELAY_ON    LOW
-#define RELAY_OFF   HIGH
+#define RELAY_ON    HIGH
+#define RELAY_OFF   LOW
 
 const int SOIL_DRY = 800;
 const int SOIL_WET = 350;
